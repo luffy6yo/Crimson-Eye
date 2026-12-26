@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# виртуальное окружение
+.venv/
+venv/
+env/
+
+# сборка (PyInstaller и прочее)
+build/
+dist/
+*.spec
+
+# IDE и мусор системы
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# локальное
+.env
+*.log
